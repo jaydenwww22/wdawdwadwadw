@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "normaltaste",
+  "version": "1.0.0",
+  "name": "Normal-Taste",
+  "description": "Taste B: Grafikeinstellungen auf normal und wieder zurück.",
+  "environment": "client",
+  "entrypoints": { "client": ["de.normaltaste.NormalTaste"] },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
